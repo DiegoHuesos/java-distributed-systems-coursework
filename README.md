@@ -1,6 +1,6 @@
 # Distributed Systems Coursework
 
-A collection of distributed systems exercises in Java and Python. It covers communication between processes through sockets, remote method calls, message brokers, and web services. The Java RMI calculator is the starting point for a clean clone.
+I completed these Java and Python exercises for the Distributed Systems course at ITAM, taught by Dr. Octavio Gutiérrez. It covers communication between processes through sockets, remote method calls, message brokers, and web services. The Java RMI calculator is the starting point for a clean clone.
 
 ## Exercises
 
