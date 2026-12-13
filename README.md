@@ -25,8 +25,8 @@ Use PowerShell on Windows with a **JDK 8** on your PATH. The example uses the or
 Clone the repository, compile the sources, and start the server in the first PowerShell window.
 
 ```powershell
-git clone https://github.com/DiegoHuesos/Sistemas_Distribuidos.git
-Set-Location .\Sistemas_Distribuidos\RMI
+git clone https://github.com/DiegoHuesos/java-distributed-systems-coursework.git
+Set-Location .\java-distributed-systems-coursework\RMI
 javac -version
 $sourceFiles = Get-ChildItem -Path src -Recurse -Filter '*.java' |
     Select-Object -ExpandProperty FullName
@@ -39,7 +39,7 @@ java '-Djava.rmi.server.hostname=127.0.0.1' -cp $classes mx.itam.packages.rmi.se
 Leave the server running. Open a second PowerShell window and run the client from the same `RMI` directory. The first command assumes the window starts in the parent folder where you cloned the repository.
 
 ```powershell
-Set-Location .\Sistemas_Distribuidos\RMI
+Set-Location .\java-distributed-systems-coursework\RMI
 $classes = Join-Path ([System.IO.Path]::GetTempPath()) 'sistemas-distribuidos-rmi-classes'
 java -cp $classes mx.itam.packages.rmi.client.ComputeClient
 ```
